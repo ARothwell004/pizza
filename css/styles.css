@@ -1,0 +1,245 @@
+html {
+    box-sizing:border-box;
+}
+
+*, *:before, *:after {
+    box-sizing:inherit;
+}
+
+iframe {
+    width: 300px;
+    height: 300px;
+}
+.topbutton {
+    text-align: center;
+    background-color: #d6e2ea;
+    color: #043c5b;
+}
+img {
+    max-width: 100%;
+}
+.logo {
+    width: 360px;
+}
+a {
+    color: #d6e2ea;
+}
+
+body {
+    background-color: #043c5b;
+}
+
+h1 {
+    font-family:Bungee;
+    color: #d6e2ea;
+    font-size: 40px;
+    padding: 10px;
+    margin: 10px;
+}
+h2 {
+    font-family:Bungee;
+    color: #d6e2ea;
+    font-size: 32px;
+    padding-left: 10px;
+    margin: 10px;
+}
+h3 {
+    font-family:Bungee;
+    color: #d6e2ea;
+    padding: 5px, 10px;
+    margin: 10px;
+}
+h4 {
+    margin-top: 15px;
+}
+p {
+    font-family:Poetsen One;
+    color: #d6e2ea;
+    padding: 10px;
+    margin: 10px;
+}
+li {
+    font-family:Poetsen One;
+    color: #d6e2ea;
+    padding: 10px;
+    margin: 10px;
+}
+.pics {
+    width: 300px;
+}
+
+.logo {
+    position: relative;
+    width: 500px;
+}
+#slideshow {
+  text-align: center;
+  overflow: hidden;
+  height: 510px;
+  width: 728px;
+  margin: 0 auto;
+}
+.slide-wrapper {
+  width: 2912px;
+  -webkit-animation: slide 18s ease infinite;
+}
+.slide {
+  float: left;
+  height: 510px;
+  width: 728px;
+}
+
+iframe {
+    padding: 10px;
+    margin: 10px;
+}
+
+@-webkit-keyframes slide {
+  20% {margin-left: 0px;}
+  30% {margin-left: -728px;}
+  50% {margin-left: -728px;}
+  60% {margin-left: -1456px;}
+  70% {margin-left: -1456px;}
+  80% {margin-left: -2184px;}
+  90% {margin-left: -2184px;}
+}
+
+.navbar {
+    position: sticky;
+    top: 0%;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid gap: 1em;
+    z-index: 2;
+    background-color: #043c5b;
+    align-items: center;
+    
+    
+}
+
+.navitem {
+    width: 100px;
+    font-size: 20px;
+    text-align: center;
+    color: #d6e2ea;
+    font-family:Bungee;
+}
+
+.stripe{
+    background-image:
+      linear-gradient(45deg, #be3d59 25%, transparent 25%), 
+      linear-gradient(135deg, #668fb3 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #be3d59 75%),
+      linear-gradient(135deg, transparent 75%, #668fb3 75%);
+    background-size:25px 25px; /* Must be a square */
+    background-position:0 0, 12.5px 0, 12.5px -12.5px, 0px 12.5px; /* Must be half of one side of the square */
+}
+
+ul {
+    list-style: none;
+}
+.menuline {
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.pizzaline{
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.saladline{
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.sandline{
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.appline {
+   position: relative;
+    width: 300px;
+    left: -37px;
+}
+.drinkline {
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.cocktailline {
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.beerline {
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.softline {
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+.historyline {
+    position: relative;
+    width: 300px;
+    left: -37px;
+}
+
+@media (min-width: 700px) {
+    .pizza {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .salads {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .subs {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .specialsand {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .apps {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .mixeddrinks {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .beer {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+    .info {
+        display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1em;
+    }
+
+    .logo {
+        position: relative;
+        left: 500px;
+    }
+    .hs {
+    width: 800px;
+}
+.pics {
+    width: 600px;
+}
+}
